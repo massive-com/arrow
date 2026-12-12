@@ -16,7 +16,7 @@
 
 module github.com/apache/arrow/go/v12
 
-go 1.18
+go 1.25
 
 require (
 	github.com/JohnCGriffin/overflow v0.0.0-20211019200055-46fa312c352c
@@ -28,7 +28,7 @@ require (
 	github.com/google/flatbuffers v2.0.8+incompatible
 	github.com/google/uuid v1.3.0
 	github.com/klauspost/asmfmt v1.3.2
-	github.com/klauspost/compress v1.15.9
+	github.com/klauspost/compress v1.20.2
 	github.com/klauspost/cpuid/v2 v2.0.9
 	github.com/minio/asm2plan9s v0.0.0-20200509001527-cdd76441f9d8
 	github.com/minio/c2goasm v0.0.0-20190812172519-36a3d3bbc4f3
